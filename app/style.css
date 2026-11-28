@@ -1,0 +1,69 @@
+/* TabelHemat — gaya tabel padat: harga besar, baris rapat, kontras kuat. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #f6f1e7; color: #14202e; font-size: 16px; line-height: 1.45; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+header { background: #10273f; color: #fff; }
+.head { display: flex; align-items: center; gap: 28px; min-height: 58px; flex-wrap: wrap; }
+.brand { font-family: Georgia, "Times New Roman", serif; font-size: 28px; font-weight: 700; color: #fff; text-decoration: none; }
+.brand span { color: #ffb703; }
+nav a { color: #d7e3ef; text-decoration: none; font-weight: 600; margin-right: 20px; font-size: 15px; }
+nav a:hover { color: #fff; text-decoration: underline; }
+.checked { margin-left: auto; font-size: 13px; color: #a8c0d4; }
+main { padding: 18px 0 30px; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+.lede { font-size: 17px; color: #33465c; margin: 0 0 14px; max-width: 980px; }
+.stats { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
+.stats span { background: #fff; border: 1px solid #d8d0bd; border-radius: 8px; padding: 8px 14px; font-size: 14px; }
+.stats b { font-size: 17px; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; background: #fff; border: 1px solid #d8d0bd; border-radius: 10px; padding: 10px; margin-bottom: 10px; }
+.filters input[type="search"] { flex: 2 1 240px; }
+.filters select, .filters input { font: inherit; font-size: 15px; padding: 9px 10px; border: 1px solid #9fb0c0; border-radius: 7px; background: #fff; color: #14202e; }
+.check { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; }
+.count { font-size: 15px; color: #33465c; margin: 4px 0 10px; }
+.tablewrap { background: #fff; border: 1px solid #d8d0bd; border-radius: 10px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: #5a6b7d; padding: 10px 12px; border-bottom: 2px solid #10273f; background: #eef2f6; }
+td { padding: 9px 12px; border-bottom: 1px solid #e4ddcb; vertical-align: middle; }
+tbody tr:nth-child(even) td { background: #faf7ef; }
+tbody tr { cursor: pointer; }
+tbody tr:hover td { background: #fff3d6; }
+td.rank { font-weight: 800; color: #8a6d00; width: 34px; text-align: center; }
+td.prod a { font-weight: 700; color: #10273f; text-decoration: none; font-size: 15px; }
+td.prod a:hover { text-decoration: underline; }
+.sub { display: block; font-size: 12px; color: #5a6b7d; }
+td.price { font-weight: 800; font-size: 18px; white-space: nowrap; }
+td.was { color: #6b7a89; text-decoration: line-through; white-space: nowrap; }
+td.off { white-space: nowrap; }
+td.off b { font-size: 17px; color: #b00020; }
+td.checked { color: #5a6b7d; font-size: 13px; white-space: nowrap; }
+.badge { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .03em; padding: 4px 8px; border-radius: 20px; white-space: nowrap; }
+.v-terendah { background: #0b6e3f; color: #fff; }
+.v-kuat { background: #175cd3; color: #fff; }
+.v-biasa { background: #e4e0d5; color: #4a4a44; }
+.v-cek { background: #f2b705; color: #3d2f00; }
+.fine { font-size: 13px; color: #5a6b7d; }
+.empty { background: #fff; border: 1px solid #d8d0bd; border-radius: 10px; padding: 22px; font-size: 17px; }
+.back a { color: #175cd3; font-weight: 700; text-decoration: none; }
+.detail { background: #fff; border: 1px solid #d8d0bd; border-radius: 12px; padding: 22px 24px; }
+.detail .meta { color: #5a6b7d; margin-top: -4px; }
+.pricebox { display: flex; gap: 28px; flex-wrap: wrap; margin: 14px 0; }
+.pricebox .lbl { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: #5a6b7d; }
+.pricebox .big { font-size: 34px; font-weight: 800; }
+.pricebox .wasbig { font-size: 26px; color: #6b7a89; text-decoration: line-through; }
+.pricebox .big.off { color: #b00020; font-size: 26px; }
+.why { font-size: 16px; }
+.src { font-size: 14px; color: #5a6b7d; }
+.btn { display: inline-block; background: #0b6e3f; color: #fff; font-weight: 700; text-decoration: none; padding: 12px 20px; border-radius: 8px; }
+.btn.small { padding: 7px 12px; font-size: 14px; }
+table.mini td { cursor: default; }
+.tag { font-size: 11px; font-weight: 800; background: #e4e0d5; border-radius: 10px; padding: 2px 7px; color: #4a4a44; }
+.tag.cheap { background: #0b6e3f; color: #fff; }
+footer { background: #10273f; color: #a8c0d4; font-size: 13px; padding: 16px 0 22px; }
+footer p { margin: 0; }
+@media (max-width: 700px) {
+  h1 { font-size: 23px; }
+  .checked { display: none; }
+  th:nth-child(4), td.was, th:nth-child(7), td.checked { display: none; }
+  td.price { font-size: 16px; }
+  .pricebox .big { font-size: 27px; }
+}
